@@ -87,10 +87,10 @@ namespace Lab4
       using (FileStream fs = new FileStream(testFile, FileMode.Open))
       using (BinaryReader br = new BinaryReader(fs))
       {
-        double d = br.ReadDouble();
-        string s = br.ReadString();
-        int i = br.ReadInt32();
-        Console.WriteLine($"Read from file: double={d}, string={s}, int={i}");
+        double double4 = br.ReadDouble();
+        string string4 = br.ReadString();
+        int int4 = br.ReadInt32();
+        Console.WriteLine($"Read from file: double={double4}, string={string4}, int={int4}");
       }
 
       FileInfo fi = new FileInfo(testFile);
